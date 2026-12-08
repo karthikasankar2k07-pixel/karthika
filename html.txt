@@ -1,0 +1,264 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechNova | Software Solutions</title>
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Tech<span>Nova.</span></h2>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#contact" class="nav-btn">Get Started</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="tagline">WELCOME TO TECHNOVA</p>
+
+            <h1>Innovative Software
+                Solutions for a
+                <span>Digital Future.</span>
+            </h1>
+
+            <p class="hero-text">
+                We transform your ideas into powerful digital experiences
+                through innovative software, web and mobile solutions.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#services" class="primary-btn">Explore Services</a>
+                <a href="#about" class="secondary-btn">Learn More →</a>
+            </div>
+
+            <div class="stats">
+                <div>
+                    <h2>150+</h2>
+                    <p>Projects</p>
+                </div>
+                <div>
+                    <h2>80+</h2>
+                    <p>Clients</p>
+                </div>
+                <div>
+                    <h2>10+</h2>
+                    <p>Experts</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=900"
+                 alt="Software developer working on computer">
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=900"
+                 alt="Our software development team">
+        </div>
+
+        <div class="about-content">
+            <p class="tagline">ABOUT OUR COMPANY</p>
+            <h2>Building Technology That Makes a Difference</h2>
+
+            <p>
+                TechNova is a modern software development company
+                dedicated to helping businesses grow through technology.
+                We create smart, scalable and reliable digital solutions.
+            </p>
+
+            <p>
+                Our passionate team combines creativity and technology
+                to deliver exceptional digital experiences.
+            </p>
+
+            <a href="#contact" class="primary-btn">Discover More</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services section" id="services">
+        <div class="section-heading">
+            <p class="tagline">WHAT WE OFFER</p>
+            <h2>Our Professional Services</h2>
+            <p>Innovative solutions to accelerate your business growth.</p>
+        </div>
+
+        <div class="service-container">
+
+            <div class="service-card">
+                <div class="service-icon">💻</div>
+                <h3>Web Development</h3>
+                <p>Modern, responsive and user-friendly websites
+                   tailored to your business needs.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">📱</div>
+                <h3>App Development</h3>
+                <p>Powerful mobile applications designed to
+                   improve customer experiences.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">⚙️</div>
+                <h3>Software Development</h3>
+                <p>Custom software solutions that simplify
+                   business operations.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">☁️</div>
+                <h3>Cloud Solutions</h3>
+                <p>Secure and scalable cloud services for
+                   modern businesses.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Promotional Video Section -->
+    <section class="video-section">
+        <div class="video-content">
+            <p class="tagline">DISCOVER OUR VISION</p>
+            <h2>Technology That Inspires Innovation</h2>
+            <p>
+                Explore how our innovative solutions can transform
+                your business and create new opportunities.
+            </p>
+        </div>
+
+        <div class="video-box">
+            <video controls poster="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1000">
+                <source src="company-video.mp4" type="video/mp4">
+                Your browser does not support video playback.
+            </video>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects section" id="projects">
+        <div class="section-heading">
+            <p class="tagline">OUR PORTFOLIO</p>
+            <h2>Recent Projects</h2>
+            <p>Some of our creative digital works.</p>
+        </div>
+
+        <div class="project-container">
+
+            <div class="project-card">
+                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=700"
+                     alt="Business analytics dashboard">
+                <div class="project-info">
+                    <h3>Business Dashboard</h3>
+                    <p>Web Application</p>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=700"
+                     alt="Mobile application design">
+                <div class="project-info">
+                    <h3>Mobile Application</h3>
+                    <p>App Development</p>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=700"
+                     alt="Software development project">
+                <div class="project-info">
+                    <h3>Enterprise Software</h3>
+                    <p>Software Development</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials section">
+        <div class="section-heading">
+            <p class="tagline">CLIENT FEEDBACK</p>
+            <h2>What Our Clients Say</h2>
+        </div>
+
+        <div class="testimonial-card">
+            <p>
+                "TechNova delivered an excellent software solution
+                for our business. Their team was professional,
+                creative and supportive throughout the project."
+            </p>
+            <h3>John Smith</h3>
+            <span>Business Owner</span>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+        <div class="section-heading">
+            <p class="tagline">GET IN TOUCH</p>
+            <h2>Let's Build Something Amazing</h2>
+            <p>Have a project in mind? Contact our team today.</p>
+        </div>
+
+        <div class="contact-container">
+
+            <div class="contact-info">
+                <h3>Contact Information</h3>
+                <p>📧 info@technova.com</p>
+                <p>📞 +91 98765 43210</p>
+                <p>📍 Tamil Nadu, India</p>
+            </div>
+
+            <form class="contact-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <input type="text" placeholder="Subject">
+                <textarea placeholder="Your Message" rows="5" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h2 class="logo">Tech<span>Nova.</span></h2>
+        <p>Creating innovative digital solutions for tomorrow.</p>
+
+        <div class="social-links">
+            <a href="#">Facebook</a>
+            <a href="#">Instagram</a>
+            <a href="#">LinkedIn</a>
+        </div>
+
+        <p class="copyright">
+            © 2026 TechNova. All Rights Reserved.
+        </p>
+    </footer>
+
+</body>
+</html>
